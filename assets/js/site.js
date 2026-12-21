@@ -125,6 +125,33 @@
     });
   });
 
+  // Pointer tilt on cards (desktop only)
+  if (!reduce && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('[data-tilt]').forEach(function (el) {
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+        el.style.transform = 'perspective(1000px) rotateX(' + (-y * 6).toFixed(2) + 'deg) rotateY(' + (x * 8).toFixed(2) + 'deg) translateY(-4px)';
+      });
+      el.addEventListener('pointerleave', function () { el.style.transform = ''; });
+    });
+  }
+
+  // Quote form: builds an e-mail in the visitor's own mail app; nothing is sent to this site
+  var qf = document.getElementById('quote-form');
+  if (qf) {
+    qf.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+      var subject = 'Proje talebi: ' + (v('q-type') || 'Genel') + (v('q-name') ? ' – ' + v('q-name') : '');
+      var body = 'Ad: ' + v('q-name') + '\nE-posta: ' + v('q-mail') + '\nProje türü: ' + v('q-type') +
+        '\nZaman planı: ' + v('q-when') + '\n\n' + v('q-msg');
+      window.location.href = 'mailto:' + qf.getAttribute('data-to') + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      var note = document.getElementById('q-note');
+      if (note) note.textContent = 'E-posta uygulaman açıldı. Açılmadıysa ' + qf.getAttribute('data-to') + ' adresine doğrudan yazabilirsin.';
+    });
+  }
+
   // Current year in footer
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
