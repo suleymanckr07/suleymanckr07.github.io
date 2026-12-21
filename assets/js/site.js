@@ -47,7 +47,7 @@
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
       });
-    }, { rootMargin: '0px 0px -8% 0px' });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.08 });
     items.forEach(function (el) { io.observe(el); });
   } else {
     items.forEach(function (el) { el.classList.add('in'); });
@@ -66,6 +66,64 @@
     });
     dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
   }
+
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Scroll-linked "stage": sets --p from 0 to 1 as the element moves up the screen
+  var scrubs = document.querySelectorAll('[data-scrub]');
+  if (scrubs.length && !reduce) {
+    var ticking = false;
+    var update = function () {
+      ticking = false;
+      var vh = window.innerHeight;
+      scrubs.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var p = 1 - (r.top - vh * 0.15) / (vh * 0.75);
+        p = Math.max(0, Math.min(1, p));
+        el.style.setProperty('--p', p.toFixed(3));
+      });
+    };
+    var req = function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    window.addEventListener('scroll', req, { passive: true });
+    window.addEventListener('resize', req);
+    update();
+  } else {
+    scrubs.forEach(function (el) { el.style.setProperty('--p', '1'); });
+  }
+
+  // Count-up numbers
+  var counters = document.querySelectorAll('[data-count]');
+  if (counters.length && 'IntersectionObserver' in window && !reduce) {
+    var co = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        co.unobserve(en.target);
+        var el = en.target, target = parseFloat(el.getAttribute('data-count')), suffix = el.getAttribute('data-suffix') || '';
+        var t0 = null, dur = 1400;
+        var step = function (t) {
+          if (!t0) t0 = t;
+          var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+          el.textContent = Math.round(target * e).toLocaleString('tr-TR') + suffix;
+          if (k < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.6 });
+    counters.forEach(function (el) { co.observe(el); });
+  }
+
+  // Gallery prev / next buttons and arrow keys
+  document.querySelectorAll('[data-gallery]').forEach(function (nav) {
+    var g = document.getElementById(nav.getAttribute('data-gallery'));
+    if (!g) return;
+    var go = function (dir) { g.scrollBy({ left: dir * g.clientWidth * 0.7, behavior: reduce ? 'auto' : 'smooth' }); };
+    nav.querySelector('[data-dir="-1"]').addEventListener('click', function () { go(-1); });
+    nav.querySelector('[data-dir="1"]').addEventListener('click', function () { go(1); });
+    g.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+    });
+  });
 
   // Current year in footer
   var y = document.getElementById('year');

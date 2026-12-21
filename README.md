@@ -7,9 +7,11 @@ Süleyman Çakır'ın mobil uygulama ve web stüdyosu **SC Studio**'nun web site
 - `index.html` — ana sayfa (uygulamalar, hizmetler, hakkımda, iletişim)
 - `daily-information.html`, `watched.html`, `football-team.html`, `confess.html`, `woo.html` — App Store / Google Play'deki uygulamaların sayfaları
 - `kira-takip.html` — Android projesi, `tikir.html` — Tıkır web projesi (çok yakında)
+- `blog.html`, `blog/` — blog yazıları
+- `gizlilik-politikasi.html` — web sitesinin kendi gizlilik politikası
 - `hizmetler.html`, `flutter-mobil-uygulama-gelistirme.html`, `web-sitesi-gelistirme.html`, `about.html`, `contact.html` — hizmet, hakkımda ve iletişim sayfaları
 - `en/` — İngilizce sürüm (ana sayfa ve yayındaki uygulamalar)
-- `*-privacy.html`, `privacy-policy.html`, `terms-of-service.html`, `child-safety.html` — mağaza sayfalarının bağlantı verdiği politika sayfaları (adresleri değiştirmeyin)
+- `*-privacy.html`, `privacy-policy.html`, `terms-of-service.html`, `child-safety.html` — uygulamaların politika sayfaları. App Store / Google Play kayıtları bu adreslere (ve aynı dosyaları sunan scmobilestudio.netlify.app adreslerine) bağlı: dosya adlarını değiştirmeyin.
 - `assets/css/site.css`, `assets/js/site.js` — tüm sayfaların ortak stili ve küçük betikleri (framework yok)
 - `assets/img/` — optimize edilmiş WebP görseller, paylaşım (Open Graph) görselleri ve simgeler
 - `images/` — orijinal görseller (`data/other_apps.json` buradaki logoları kullanır)

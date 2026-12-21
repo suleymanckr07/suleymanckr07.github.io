@@ -258,4 +258,34 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://suleymanckr07.github.io/assets/img/og/hizmetler.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://suleymanckr07.github.io/blog.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://suleymanckr07.github.io/gizlilik-politikasi.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://suleymanckr07.github.io/blog/flutter-nedir.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://suleymanckr07.github.io/blog/aso-nedir.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://suleymanckr07.github.io/blog/uygulama-yayinlama-rehberi.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
