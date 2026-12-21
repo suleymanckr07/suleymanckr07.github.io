@@ -1,291 +1,134 @@
 <!DOCTYPE html>
-<html lang="tr">
-
+<html lang="tr" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Turistly - Yapay Zeka Destekli Seyahat Asistanı | Süleyman Çakır</title>
-
-    <!-- SEO Meta Tags -->
-    <meta name="description"
-        content="Turistly - Yapay zeka ile kişiselleştirilmiş seyahat rotaları oluşturun, çeviri yapın ve dünyayı keşfedin. Flutter ile geliştirilmiş modern seyahat asistanı.">
-    <meta name="keywords"
-        content="Turistly, Seyahat Asistanı, Yapay Zeka, Gezi Rehberi, Rota Planlama, Flutter App, Travel App, AI Travel">
-    <meta name="author" content="Süleyman Çakır">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://suleymanckr07.github.io/woo.html">
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://suleymanckr07.github.io/woo.html">
-    <meta property="og:title" content="Turistly | AI Seyahat Asistanı">
-    <meta property="og:description"
-        content="Yapay zeka ile size özel seyahat rotaları. Turistly ile dünyayı daha akıllıca keşfedin.">
-    <meta property="og:image" content="https://suleymanckr07.github.io/images/1.png">
-
-    <!-- JSON-LD for SoftwareApplication -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Turistly",
-      "operatingSystem": "Android, iOS",
-      "applicationCategory": "TravelApplication",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Süleyman Çakır"
-      },
-      "description": "AI-powered travel assistant that creates personalized routes and offers translation features."
-    }
-    </script>
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Animation -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <!-- GLightbox -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="css/modern-style.css">
-    <link rel="shortcut icon" href="images/1.png" type="image/png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turistly – Yapay Zekâ Destekli Seyahat ve Sosyal Ağ Uygulaması</title>
+<meta name="description" content="Turistly ile gezdiğin şehirleri ve anılarını paylaş, gezginleri takip et, gezi ve etkinlik planla. Yapay zekâ sana özel destinasyon önerileri sunar. iOS ve Android.">
+<meta name="author" content="Süleyman Çakır">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://suleymanckr07.github.io/woo.html">
+<link rel="alternate" hreflang="tr" href="https://suleymanckr07.github.io/woo.html">
+<link rel="alternate" hreflang="en" href="https://suleymanckr07.github.io/en/woo.html">
+<link rel="alternate" hreflang="x-default" href="https://suleymanckr07.github.io/woo.html">
+<meta name="theme-color" content="#f6f8ff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#070b18" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SC Studio">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Turistly – Yapay Zekâ Destekli Seyahat ve Sosyal Ağ Uygulaması">
+<meta property="og:description" content="Turistly ile gezdiğin şehirleri ve anılarını paylaş, gezginleri takip et, gezi ve etkinlik planla. Yapay zekâ sana özel destinasyon önerileri sunar. iOS ve Android.">
+<meta property="og:url" content="https://suleymanckr07.github.io/woo.html">
+<meta property="og:image" content="https://suleymanckr07.github.io/assets/img/og/turistly.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Turistly – Yapay Zekâ Destekli Seyahat ve Sosyal Ağ Uygulaması">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Turistly – Yapay Zekâ Destekli Seyahat ve Sosyal Ağ Uygulaması">
+<meta name="twitter:description" content="Turistly ile gezdiğin şehirleri ve anılarını paylaş, gezginleri takip et, gezi ve etkinlik planla. Yapay zekâ sana özel destinasyon önerileri sunar. iOS ve Android.">
+<meta name="twitter:image" content="https://suleymanckr07.github.io/assets/img/og/turistly.jpg">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="assets/css/site.css?v=5">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","@id":"https://suleymanckr07.github.io/woo.html#app","name":"Turistly – Travel & Social","url":"https://suleymanckr07.github.io/woo.html","description":"Turistly ile gezdiğin şehirleri ve anılarını paylaş, gezginleri takip et, gezi ve etkinlik planla. Yapay zekâ sana özel destinasyon önerileri sunar. iOS ve Android.","operatingSystem":"iOS, Android","applicationCategory":"TravelApplication","image":"https://suleymanckr07.github.io/assets/img/apps/turistly-512.webp","screenshot":["https://suleymanckr07.github.io/assets/img/store/turistly/1.webp","https://suleymanckr07.github.io/assets/img/store/turistly/2.webp","https://suleymanckr07.github.io/assets/img/store/turistly/3.webp","https://suleymanckr07.github.io/assets/img/store/turistly/4.webp","https://suleymanckr07.github.io/assets/img/store/turistly/5.webp","https://suleymanckr07.github.io/assets/img/store/turistly/6.webp","https://suleymanckr07.github.io/assets/img/store/turistly/7.webp","https://suleymanckr07.github.io/assets/img/store/turistly/8.webp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"author":{"@id":"https://suleymanckr07.github.io/#person"},"publisher":{"@id":"https://suleymanckr07.github.io/#organization"},"inLanguage":"tr","sameAs":["https://apps.apple.com/tr/app/turistly-travel-social/id6749243524","https://play.google.com/store/apps/details?id=com.woo.tales"],"installUrl":["https://apps.apple.com/tr/app/turistly-travel-social/id6749243524","https://play.google.com/store/apps/details?id=com.woo.tales"],"contentRating":"4+"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SC Studio","item":"https://suleymanckr07.github.io/"},{"@type":"ListItem","position":2,"name":"Uygulamalar","item":"https://suleymanckr07.github.io/#uygulamalar"},{"@type":"ListItem","position":3,"name":"Turistly","item":"https://suleymanckr07.github.io/woo.html"}]},{"@type":"Organization","@id":"https://suleymanckr07.github.io/#organization","name":"SC Studio","alternateName":["SC Mobile Studio","SC Studio – Süleyman Çakır"],"url":"https://suleymanckr07.github.io/","description":"Süleyman Çakır’ın Flutter ile mobil uygulama ve web projeleri geliştirdiği stüdyo.","areaServed":"TR","knowsAbout":["Flutter","Mobil uygulama geliştirme","Web sitesi geliştirme","SEO","ASO"],"logo":{"@type":"ImageObject","url":"https://suleymanckr07.github.io/assets/img/sc-studio-logo.png","width":512,"height":512},"founder":{"@id":"https://suleymanckr07.github.io/#person"},"email":"scmobilestudio@gmail.com","sameAs":["https://github.com/suleymanckr07","https://www.linkedin.com/in/suleymancakir0/","https://www.instagram.com/suleymancakir07"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","email":"scmobilestudio@gmail.com","availableLanguage":["tr","en"]}]},{"@type":"Person","@id":"https://suleymanckr07.github.io/#person","name":"Süleyman Çakır","url":"https://suleymanckr07.github.io/","image":"https://suleymanckr07.github.io/assets/img/suleyman-cakir.webp","jobTitle":"Flutter Developer & Software Engineer","worksFor":{"@id":"https://suleymanckr07.github.io/#organization"},"sameAs":["https://www.linkedin.com/in/suleymancakir0/","https://github.com/suleymanckr07","https://www.instagram.com/suleymancakir07"],"knowsAbout":["Flutter","Dart","Firebase","Mobile App Development","iOS","Android","Artificial Intelligence","UI/UX Design"]}]}</script>
 </head>
-
 <body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="./" aria-label="SC Studio — Ana sayfa"><img src="assets/img/studio-mark.webp" width="30" height="30" alt="">SC Studio</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="applications.html" aria-current=page>Uygulamalar</a></li>
+      <li><a href="hizmetler.html">Hizmetler</a></li>
+      <li><a href="tikir.html">Tıkır</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html">Hakkımda</a></li>
+      <li><a href="contact.html">İletişim</a></li>
+    </ul>
+    <div class="nav-tools">
+      <a class="icon-btn" href="en/woo.html" hreflang="en" lang="en" title="English">EN</a>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Açık/koyu tema"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class=moon><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class=sun><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button class="icon-btn menu-btn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="nav-links"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<nav class="local-nav" aria-label="Turistly" style="--accent:#0d9488"><div class="container">
+  <strong>Turistly</strong><a href="#ozellikler">Özellikler</a><a href="#ekran-goruntuleri">Görüntüler</a><a href="#gizlilik">Gizlilik</a>
+  <a class="pill" href="https://apps.apple.com/tr/app/turistly-travel-social/id6749243524" target="_blank" rel="noopener">İndir</a>
+</div></nav>
+<main id="main">
+<section class="hero hero2 app-hero" style="--accent:#0d9488">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <nav class="crumbs fade-in" style="--d:0ms" aria-label="breadcrumb"><ol><li><a href="./">Ana sayfa</a></li><li><a href="applications.html">Uygulamalar</a></li><li aria-current="page">Turistly</li></ol></nav>
+      <img class="app-icon fade-in" style="--d:80ms" src="assets/img/apps/turistly-512.webp" width="112" height="112" alt="Turistly uygulama simgesi">
+      <h1><span class="word" style="--i:0">Turistly</span> <span class="word" style="--i:1">–</span> <span class="word" style="--i:2">Travel</span> <span class="word" style="--i:3">&amp;</span> <span class="word" style="--i:4">Social</span></h1>
+      <p class="lead fade-in" style="--d:600ms">Gezginlerin buluştuğu sosyal ağ, yapay zekâ destekli önerilerle.</p>
+      <div class="chips fade-in" style="--d:700ms"><span class="chip">Seyahat &amp; sosyal</span><span class="chip">iOS ve Android</span><span class="chip">Ücretsiz</span><span class="chip">Yaş 4+</span></div>
+      <div class="btn-row fade-in" style="--d:800ms"><a class="store " href="https://apps.apple.com/tr/app/turistly-travel-social/id6749243524" target="_blank" rel="noopener" aria-label="App Store"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.27 1.23-2.51 1.25-2.57-.03-.01-2.39-.92-2.41-3.63zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg><span><small>İndirin</small><b>App Store</b></span></a><a class="store " href="https://play.google.com/store/apps/details?id=com.woo.tales" target="_blank" rel="noopener" aria-label="Google Play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#34A853" d="M3.6 2.2 13.3 12l-9.7 9.8c-.36-.2-.6-.6-.6-1.07V3.27c0-.47.24-.87.6-1.07z"/><path fill="#FBBC04" d="m16.6 15.3-3.3-3.3 3.3-3.3 3.7 2.1c.93.53.93 1.87 0 2.4z"/><path fill="#4285F4" d="M16.6 15.3 13.3 12l-9.7 9.8c.33.18.75.2 1.13-.02z"/><path fill="#EA4335" d="M16.6 8.7 4.73 2.02c-.38-.22-.8-.2-1.13-.02l9.7 9.8z"/></svg><span><small>Edinin</small><b>Google Play</b></span></a></div>
+    </div>
+    <div class="hero-visual fade-in" style="--d:300ms" data-scrub aria-hidden="true"><div class="device poster front" style="--ar:540/960"><img src="assets/img/store/turistly/2.webp" srcset="assets/img/store/turistly/2-sm.webp 300w, assets/img/store/turistly/2.webp 540w" sizes="(max-width:700px) 44vw, 300px" width="540" height="960" alt="" fetchpriority=high decoding="async"></div><div class="device poster back-l" style="--ar:540/960"><img src="assets/img/store/turistly/5.webp" srcset="assets/img/store/turistly/5-sm.webp 300w, assets/img/store/turistly/5.webp 540w" sizes="(max-width:700px) 44vw, 300px" width="540" height="960" alt="" loading=lazy decoding="async"></div><div class="device poster back-r" style="--ar:540/960"><img src="assets/img/store/turistly/7.webp" srcset="assets/img/store/turistly/7-sm.webp 300w, assets/img/store/turistly/7.webp 540w" sizes="(max-width:700px) 44vw, 300px" width="540" height="960" alt="" loading=lazy decoding="async"></div></div>
+  </div>
+</section>
+<section id="genel-bakis" style="padding-block:clamp(70px,9vw,120px)"><div class="narrow center reveal"><p class="lead" style="font-size:clamp(1.4rem,2.8vw,2.2rem);color:var(--text);max-width:none">Seyahat topluluğu ile tanış. Gittiğin yerleri paylaş, diğer gezginlerden ilham al, birlikte geziler ve etkinlikler düzenle. Yapay zekâ ise sana özel yerler ve içerikler önerir.</p></div></section>
+<section id="ozellikler" class="alt" style="--accent:#0d9488">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Özellikler</span><h2>Öne çıkanlar.</h2></div>
+    <div class="feature-grid"><div class="feature reveal" style="--d:0ms"><span class="ficon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></span><h3>Fotoğraf ve anı paylaşımı</h3><p>Gittiğin şehirleri, ülkeleri ve doğal güzellikleri paylaş.</p></div><div class="feature reveal" style="--d:100ms"><span class="ficon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M8 17V10M13 17V6M18 17v-4"/></svg></span><h3>Anket ve etkinlik</h3><p>Toplulukla etkileşime geç, geziler ve etkinlikler düzenle.</p></div><div class="feature reveal" style="--d:200ms"><span class="ficon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M16 3.1a4 4 0 0 1 0 7.8M22 21a7 7 0 0 0-5-6.7"/></svg></span><h3>Takip ve yorum</h3><p>Diğer gezginlerle bağ kur, deneyimlerini tartış.</p></div><div class="feature reveal" style="--d:0ms"><span class="ficon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.9L19 9.7l-4.6 2.6L13 18l-1-5.6L7 10l5-1.4z"/><path d="M5 19l1 2M19 3l-1 2"/></svg></span><h3>Yapay zekâ önerileri</h3><p>Sana özel destinasyon ve içerik önerileri.</p></div><div class="feature reveal" style="--d:100ms"><span class="ficon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z"/></svg></span><h3>Dinamik keşif</h3><p>Yeni yerleri keşfetmenin sosyal ve modern yolu.</p></div></div>
+    
+  </div>
+</section>
+<section id="ekran-goruntuleri" style="--accent:#0d9488">
+  <div class="container"><div class="section-head center reveal"><span class="eyebrow">Ekran görüntüleri</span><h2>Yakından bak.</h2></div></div>
+  <div class="gallery" id="gal-turistly" tabindex="0" aria-label="Ekran görüntüleri" style="--ar:9/16"><button type="button" data-full="assets/img/store/turistly/1.webp"><img src="assets/img/store/turistly/1-sm.webp" srcset="assets/img/store/turistly/1-sm.webp 300w, assets/img/store/turistly/1.webp 540w" sizes="(max-width:700px) 60vw, 260px" width="540" height="960" alt="Turistly ekran görüntüsü 1" loading="lazy" decoding="async"></button><button type="button" data-full="assets/img/store/turistly/2.webp"><img src="assets/img/store/turistly/2-sm.webp" srcset="assets/img/store/turistly/2-sm.webp 300w, assets/img/store/turistly/2.webp 540w" sizes="(max-width:700px) 60vw, 260px" width="540" height="960" alt="Turistly ekran görüntüsü 2" loading="lazy" decoding="async"></button><button type="button" data-full="assets/img/store/turistly/3.webp"><img src="assets/img/store/turistly/3-sm.webp" srcset="assets/img/store/turistly/3-sm.webp 300w, assets/img/store/turistly/3.webp 540w" sizes="(max-width:700px) 60vw, 260px" width="540" height="960" alt="Turistly ekran görüntüsü 3" loading="lazy" decoding="async"></button><button type="button" data-full="assets/img/store/turistly/4.webp"><img src="assets/img/store/turistly/4-sm.webp" srcset="assets/img/store/turistly/4-sm.webp 300w, assets/img/store/turistly/4.webp 540w" sizes="(max-width:700px) 60vw, 260px" width="540" height="960" alt="Turistly ekran görüntüsü 4" loading="lazy" decoding="async"></button><button type="button" data-full="assets/img/store/turistly/5.webp"><img src="assets/img/store/turistly/5-sm.webp" srcset="assets/img/store/turistly/5-sm.webp 300w, assets/img/store/turistly/5.webp 540w" sizes="(max-width:700px) 60vw, 260px" width="540" height="960" alt="Turistly ekran görüntüsü 5" loading="lazy" decoding="async"></button><button type="button" data-full="assets/img/store/turistly/6.webp"><img src="assets/img/store/turistly/6-sm.webp" srcset="assets/img/store/turistly/6-sm.webp 300w, assets/img/store/turistly/6.webp 540w" sizes="(max-width:700px) 60vw, 260px" width="540" height="960" alt="Turistly ekran görüntüsü 6" loading="lazy" decoding="async"></button><button type="button" data-full="assets/img/store/turistly/7.webp"><img src="assets/img/store/turistly/7-sm.webp" srcset="assets/img/store/turistly/7-sm.webp 300w, assets/img/store/turistly/7.webp 540w" sizes="(max-width:700px) 60vw, 260px" width="540" height="960" alt="Turistly ekran görüntüsü 7" loading="lazy" decoding="async"></button><button type="button" data-full="assets/img/store/turistly/8.webp"><img src="assets/img/store/turistly/8-sm.webp" srcset="assets/img/store/turistly/8-sm.webp 300w, assets/img/store/turistly/8.webp 540w" sizes="(max-width:700px) 60vw, 260px" width="540" height="960" alt="Turistly ekran görüntüsü 8" loading="lazy" decoding="async"></button></div>
+  <div class="gallery-nav" data-gallery="gal-turistly"><button type="button" data-dir="-1" aria-label="Önceki"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" data-dir="1" aria-label="Sonraki"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button></div>
+</section>
 
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="container">
-            <a href="index.html" class="navbar-brand">
-                <img src="images/logo.png" alt="Logo">
-                Süleyman Çakır
-            </a>
-
-            <ul class="nav-links">
-                <li><a href="index.html#home" class="nav-link" data-i18n="nav_home">Ana Sayfa</a></li>
-                <li><a href="index.html#about" class="nav-link" data-i18n="nav_about">Hakkımda</a></li>
-                <li><a href="index.html#portfolio" class="nav-link active" data-i18n="nav_apps">Uygulamalarım</a></li>
-                <li><a href="index.html#contact" class="nav-link" data-i18n="nav_contact">İletişim</a></li>
-            </ul>
-            <!-- Mobile Menu Toggle (To be implemented with JS) -->
-            <button class="btn btn-glass mobile-menu-btn" style="padding: 0.5rem; display: none;">
-                <i class="fas fa-bars"></i>
-            </button>
-
-            <!-- Language Toggle -->
-            <a href="#" id="language-toggle" class="btn btn-glass"
-                style="margin-left: 1rem; padding: 0.5rem 1rem; min-width: 50px; text-align: center;">EN</a>
-        </div>
-    </nav>
-
-    <!-- App Hero Section -->
-    <section class="hero" style="min-height: 80vh;">
-        <div class="hero-visual"
-            style="background: radial-gradient(circle, rgba(99, 102, 241, 0.2) 0%, transparent 70%);"></div>
-        <div class="container">
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
-                <div data-aos="fade-right">
-                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-                        <img src="images/1.png" alt="App Logo"
-                            style="width: 80px; height: 80px; border-radius: 20px; box-shadow: var(--shadow-md);">
-                        <span data-i18n="tag_ai_travel"
-                            style="background: rgba(99, 102, 241, 0.2); color: #818cf8; padding: 0.5rem 1rem; border-radius: 50px; font-weight: 600; border: 1px solid rgba(99, 102, 241, 0.3);">AI
-                            Travel Assistant</span>
-                    </div>
-                    <h1 data-i18n="turistly_hero_title">Yapay Zeka Destekli Seyahat Asistanı</h1>
-                    <p class="lead" style="font-size: 1.25rem;" data-i18n="turistly_hero_desc">Dünyayı keşfetmek artık
-                        çok daha akıllıca. Yapay zeka
-                        destekli rehberiniz ile size özel rotalar oluşturun, gizli kalmış güzellikleri keşfedin.</p>
-
-                    <div style="display: flex; gap: 1rem; margin-top: 2rem;">
-                        <a href="https://play.google.com/store/apps/details?id=com.woo.tales" class="btn btn-primary"
-                            style="box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);">
-                            <i class="fab fa-google-play"></i> <span data-i18n="app_download">Hemen İndir</span>
-                        </a>
-                        <a href="#features" class="btn btn-glass" data-i18n="app_features">
-                            Özellikler
-                        </a>
-                    </div>
-                </div>
-
-                <div data-aos="fade-left" style="position: relative;">
-                    <img src="images/features/1.png" alt="App Screenshot"
-                        style="width: 100%; max-width: 350px; border-radius: 30px; border: 4px solid rgba(255,255,255,0.1); box-shadow: var(--shadow-lg); margin: 0 auto; display: block; transform: rotate(-5deg);">
-                    <img src="images/features/2.png" alt="App Screenshot"
-                        style="width: 100%; max-width: 350px; border-radius: 30px; border: 4px solid rgba(255,255,255,0.1); box-shadow: var(--shadow-lg); position: absolute; top: 10%; right: 10%; transform: rotate(5deg); z-index: -1; opacity: 0.6;">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Grid -->
-    <section id="features">
-        <div class="container">
-            <div class="section-title" data-aos="fade-up">
-                <span data-i18n="app_features_span">Neler Yapabilirsiniz?</span>
-                <h2 data-i18n="turistly_features_h2">Yapay Zeka ile Seyahat</h2>
-            </div>
-
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
-                <div class="glass-card" data-aos="fade-up">
-                    <i class="fas fa-robot" style="font-size: 2rem; color: #818cf8; margin-bottom: 1.5rem;"></i>
-                    <h3 data-i18n="turistly_feature_1_title">AI Destekli Rota</h3>
-                    <p data-i18n="turistly_feature_1_desc">İlgi alanlarınızı belirtin, yapay zeka size en uygun gezi
-                        rotasını saniyeler içinde oluştursun.
-                    </p>
-                </div>
-                <div class="glass-card" data-aos="fade-up" data-aos-delay="100">
-                    <i class="fas fa-language" style="font-size: 2rem; color: #818cf8; margin-bottom: 1.5rem;"></i>
-                    <h3 data-i18n="turistly_feature_2_title">Kişisel Öneriler</h3>
-                    <p data-i18n="turistly_feature_2_desc">Dil engeline takılmayın. Yerel halkla iletişim kurmak için
-                        anlık çeviri özelliğini kullanın.</p>
-                </div>
-                <div class="glass-card" data-aos="fade-up" data-aos-delay="200">
-                    <i class="fas fa-map-marked-alt"
-                        style="font-size: 2rem; color: #818cf8; margin-bottom: 1.5rem;"></i>
-                    <h3 data-i18n="turistly_feature_3_title">Çevrimdışı Mod</h3>
-                    <p data-i18n="turistly_feature_3_desc">Bütçenizi yönetin, harcamalarınızı takip edin ve en uygun
-                        fiyatlı yerleri keşfedin.</p>
-                </div>
-                <div class="glass-card" data-aos="fade-up" data-aos-delay="300">
-                    <i class="fas fa-camera" style="font-size: 2rem; color: #818cf8; margin-bottom: 1.5rem;"></i>
-                    <h3 data-i18n="turistly_feature_4_title">Anılarını Paylaş</h3>
-                    <p data-i18n="turistly_feature_4_desc">Gezdiğiniz yerleri, çektiğiniz fotoğrafları diğer gezginlerle
-                        paylaşın ve ilham olun.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials -->
-    <section>
-        <div class="container">
-            <div class="section-title" data-aos="fade-up">
-                <span data-i18n="turistly_testimonials_span">Kullanıcılar Ne Diyor?</span>
-                <h2 data-i18n="turistly_testimonials_h2">Mutlu Gezginler</h2>
-            </div>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
-                <div class="glass-card" data-aos="fade-up">
-                    <div style="color: #fbbf24; margin-bottom: 1rem;">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-                            class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p style="font-style: italic; margin-bottom: 1.5rem;" data-i18n="turistly_testimonial_1_text">
-                        "Seyahat planlamayı bu kadar kolaylaştıran
-                        başka bir uygulama görmedim. Yapay zeka önerileri nokta atışı!"</p>
-                    <h5 style="margin-bottom: 0;" data-i18n="turistly_testimonial_1_author">Ahmet Y.</h5>
-                    <small style="color: var(--text-muted);" data-i18n="turistly_testimonial_1_role">Gezgin</small>
-                </div>
-                <div class="glass-card" data-aos="fade-up" data-aos-delay="100">
-                    <div style="color: #fbbf24; margin-bottom: 1rem;">
-                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-                            class="fas fa-star"></i><i class="fas fa-star"></i>
-                    </div>
-                    <p style="font-style: italic; margin-bottom: 1.5rem;" data-i18n="turistly_testimonial_2_text">"Yurt
-                        dışında dil sorunu yaşamadan gezmemi
-                        sağladı. Çeviri özelliği hayat kurtarıcı."</p>
-                    <h5 style="margin-bottom: 0;" data-i18n="turistly_testimonial_2_author">Mehmet S.</h5>
-                    <small style="color: var(--text-muted);" data-i18n="turistly_testimonial_2_role">Macera
-                        Tutkunu</small>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Gallery -->
-    <section id="gallery">
-        <div class="container">
-            <div class="section-title">
-                <span data-i18n="app_interface_span">Arayüz</span>
-                <h2 data-i18n="app_interface_h2">Uygulama Görüntüleri</h2>
-            </div>
-
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
-                <a href="images/features/1.png" class="glightbox">
-                    <img src="images/features/1.png" alt="Screenshot"
-                        style="width: 100%; border-radius: 12px; transition: transform 0.3s;"
-                        onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-                </a>
-                <a href="images/features/2.png" class="glightbox">
-                    <img src="images/features/2.png" alt="Screenshot"
-                        style="width: 100%; border-radius: 12px; transition: transform 0.3s;"
-                        onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-                </a>
-                <a href="images/features/3.png" class="glightbox">
-                    <img src="images/features/3.png" alt="Screenshot"
-                        style="width: 100%; border-radius: 12px; transition: transform 0.3s;"
-                        onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-                </a>
-                <a href="images/features/4.png" class="glightbox">
-                    <img src="images/features/4.png" alt="Screenshot"
-                        style="width: 100%; border-radius: 12px; transition: transform 0.3s;"
-                        onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer
-        style="padding: 2rem 0; border-top: 1px solid rgba(255,255,255,0.05); text-align: center; font-size: 0.9rem; color: var(--text-muted); margin-top: 4rem;">
-        <div class="container">
-            <p data-i18n="footer_rights">&copy; 2026 Turistly - Süleyman Çakır. Tüm hakları saklıdır.</p>
-            <div style="margin-top: 1rem;">
-                <a href="privacy-policy.html" style="margin: 0 10px; color: var(--text-light);"
-                    data-i18n="app_privacy">Gizlilik Politikası</a>
-                <a href="terms-of-service.html" style="margin: 0 10px; color: var(--text-light);"
-                    data-i18n="app_terms">Hizmet Şartları</a>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="js/translations.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
-
-    <script>
-        AOS.init({
-            duration: 800,
-            once: true
-        });
-
-        const lightbox = GLightbox({
-            touchNavigation: true,
-            loop: true,
-            autoplayVideos: true
-        });
-
-        // Simple Mobile Menu Toggle
-        const mobileBtn = document.querySelector('.mobile-menu-btn');
-        const navLinks = document.querySelector('.nav-links');
-
-        if (window.innerWidth <= 992) {
-            mobileBtn.style.display = 'block';
-        }
-
-        window.addEventListener('resize', () => {
-            if (window.innerWidth <= 992) {
-                mobileBtn.style.display = 'block';
-            } else {
-                mobileBtn.style.display = 'none';
-                navLinks.style.display = 'flex';
-            }
-        });
-    </script>
+<section id="gizlilik" class="alt" style="--accent:#0d9488">
+  <div class="container"><div class="section-head center reveal"><span class="eyebrow">Gizlilik ve destek</span><h2>Verilerin, senin kontrolünde.</h2></div>
+  <div class="legal-box reveal"><a href="privacy-policy.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Gizlilik Politikası<small>Bu uygulamanın verileri nasıl işlediği</small></span></a><a href="terms-of-service.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><span>Hizmet Şartları<small>Turistly</small></span></a><a href="mailto:scmobilestudio@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Destek<small>scmobilestudio@gmail.com</small></span></a></div></div>
+</section>
+<section>
+  <div class="container"><div class="section-head center reveal"><h2>Diğer uygulamalarımız</h2></div><div class="tiles"><article class="tile reveal" style="--accent:#2563eb;--d:0ms">
+  <img class="t-icon" src="assets/img/apps/gunluk-bilgi.webp" width="58" height="58" alt="Günlük Bilgi uygulama simgesi" loading="lazy">
+  <span class="tag">Genel kültür</span>
+  <h3>Günlük Bilgi</h3>
+  <p>Öğren, keşfet, paylaş.</p>
+  <span class="dl"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg> 10.000+ indirme · Google Play</span>
+  <div class="links"><a class="more-link" href="daily-information.html">Daha fazla bilgi</a><a class="more-link" href="https://apps.apple.com/tr/app/g%C3%BCnl%C3%BCk-bilgi-yeni-bilgiler/id6749371652" target="_blank" rel="noopener">App Store</a><a class="more-link" href="https://play.google.com/store/apps/details?id=com.sc.daily_information" target="_blank" rel="noopener">Google Play</a></div>
+  <div class="t-devices n2" aria-hidden="true"><div class="device poster front" style="--ar:540/960"><img src="assets/img/store/gunluk-bilgi/2.webp" srcset="assets/img/store/gunluk-bilgi/2-sm.webp 300w, assets/img/store/gunluk-bilgi/2.webp 540w" sizes="(max-width:700px) 40vw, 230px" width="540" height="960" alt="" loading=lazy decoding="async"></div><div class="device poster back-l" style="--ar:540/960"><img src="assets/img/store/gunluk-bilgi/4.webp" srcset="assets/img/store/gunluk-bilgi/4-sm.webp 300w, assets/img/store/gunluk-bilgi/4.webp 540w" sizes="(max-width:700px) 40vw, 230px" width="540" height="960" alt="" loading=lazy decoding="async"></div></div>
+</article><article class="tile reveal" style="--accent:#f97316;--d:120ms">
+  <img class="t-icon" src="assets/img/apps/kare.webp" width="58" height="58" alt="Kare uygulama simgesi" loading="lazy">
+  <span class="tag">Film &amp; dizi</span>
+  <h3>Kare</h3>
+  <p>Film ve dizi tutkunları için en interaktif keşif platformu.</p>
+  <span class="dl"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg> 1.000+ indirme · Google Play</span>
+  <div class="links"><a class="more-link" href="watched.html">Daha fazla bilgi</a><a class="more-link" href="https://apps.apple.com/tr/app/kare-film-dizi-takip/id6749468704" target="_blank" rel="noopener">App Store</a><a class="more-link" href="https://play.google.com/store/apps/details?id=com.sc.watched" target="_blank" rel="noopener">Google Play</a></div>
+  <div class="t-devices n2" aria-hidden="true"><div class="device poster front" style="--ar:444/960"><img src="assets/img/store/kare/2.webp" srcset="assets/img/store/kare/2-sm.webp 300w, assets/img/store/kare/2.webp 444w" sizes="(max-width:700px) 40vw, 230px" width="444" height="960" alt="" loading=lazy decoding="async"></div><div class="device poster back-l" style="--ar:444/960"><img src="assets/img/store/kare/6.webp" srcset="assets/img/store/kare/6-sm.webp 300w, assets/img/store/kare/6.webp 444w" sizes="(max-width:700px) 40vw, 230px" width="444" height="960" alt="" loading=lazy decoding="async"></div></div>
+</article></div></div>
+</section>
+<dialog class="lightbox" id="lightbox" aria-label="Ekran görüntüleri"><img src="data:," alt=""><form method="dialog"><button class="icon-btn" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form></dialog>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div><a class="brand" href="./"><img src="assets/img/studio-mark.webp" width="30" height="30" alt="" loading="lazy">SC Studio</a>
+        <p style="margin-top:12px">Süleyman Çakır’ın mobil uygulama ve web stüdyosu. Flutter ile Türkiye’den geliştirildi.</p></div>
+      <div><h4>Uygulamalar</h4><ul><li><a href="daily-information.html">Günlük Bilgi</a></li><li><a href="watched.html">Kare</a></li><li><a href="football-team.html">Halısaha Kadrom</a></li><li><a href="confess.html">İtirafım Var</a></li><li><a href="woo.html">Turistly</a></li></ul></div>
+      <div><h4>Stüdyo</h4><ul><li><a href="hizmetler.html">Hizmetler</a></li><li><a href="flutter-mobil-uygulama-gelistirme.html">Flutter ile uygulama</a></li><li><a href="web-sitesi-gelistirme.html">Web sitesi geliştirme</a></li><li><a href="tikir.html">Tıkır</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+      <div><h4>Kurumsal</h4><ul><li><a href="about.html">Hakkımda</a></li><li><a href="contact.html">İletişim</a></li><li><a href="gizlilik-politikasi.html">Gizlilik Politikası</a></li></ul></div>
+      <div><h4>İletişim</h4><ul>
+        <li><a href="mailto:suleymancakirxr@gmail.com">suleymancakirxr@gmail.com</a></li><li><a href="mailto:scmobilestudio@gmail.com">scmobilestudio@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/suleymancakir0/" rel="me noopener" target="_blank">LinkedIn</a></li><li><a href="https://github.com/suleymanckr07" rel="me noopener" target="_blank">GitHub</a></li>
+        <li><a href="https://www.instagram.com/suleymancakir07" rel="me noopener" target="_blank">Instagram</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© <span id="year">2026</span> SC Studio · Süleyman Çakır. Tüm hakları saklıdır.</span><a href="gizlilik-politikasi.html">Gizlilik Politikası</a></div>
+  </div>
+</footer>
+<script src="assets/js/site.js?v=5" defer></script>
 </body>
-
 </html>
