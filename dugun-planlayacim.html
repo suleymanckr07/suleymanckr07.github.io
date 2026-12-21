@@ -1,629 +1,140 @@
 <!DOCTYPE html>
-<html lang="tr">
-
+<html lang="tr" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Düğün Planlayacım - Offline Düğün Planlama Uygulaması</title>
-    <!-- Favicon -->
-    <link rel="shortcut icon" href="images/dugun/dugun.png" type="image/png">
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- AOS Animation -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css">
-    <!-- GLightbox CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
-    <!-- Meta Tags -->
-    <meta name="description"
-        content="Düğün Planlayacım, tüm düğün hazırlıklarınızı kolayca organize etmenizi sağlayan, internet bağlantısı gerektirmeden çalışan ücretsiz bir uygulamadır.">
-    <meta name="keywords"
-        content="düğün planlama, çeyiz listesi, düğün, organizasyon, mobil uygulama, android, offline, yerel depolama">
-    <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Düğün Planlayacım - Offline Düğün Planlama Uygulaması">
-    <meta property="og:description"
-        content="Düğün hazırlıklarınızı kolayca organize edin! İnternet bağlantısı gerektirmeden çalışan, verilerinizi sadece cihazınızda saklayan güvenli düğün planlama uygulaması.">
-    <meta property="og:image" content="https://suleymanckr07.github.io/images/dugun/dugun.png">
-    <meta property="og:url" content="https://suleymanckr07.github.io/dugun-planlayacim.html">
-    <meta property="og:type" content="website">
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://suleymanckr07.github.io/dugun-planlayacim.html">
-    <!-- Structured Data -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Düğün Planlayacım",
-      "operatingSystem": "Android",
-      "applicationCategory": "LifestyleApplication",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.7",
-        "ratingCount": "300",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "description": "Düğün hazırlıklarınızı kolayca organize etmenizi sağlayan, internet bağlantısı gerektirmeden çalışan ücretsiz bir uygulama.",
-      "image": "https://suleymanckr07.github.io/images/dugun/dugun.png",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.sc_my_dowry",
-      "author": {
-        "@type": "Person",
-        "name": "Süleyman Çakır"
-      }
-    }
-    </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Düğün Planlayacım – Çevrimdışı Düğün Planlama ve Çeyiz Listesi Uygulaması</title>
+<meta name="description" content="Düğün Planlayacım ile düğün hazırlıklarını tek uygulamada organize et: yapılacaklar, bütçe ve davetli listesi. İnternet gerektirmez, veriler cihazında kalır.">
+<meta name="author" content="Süleyman Çakır">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://suleymanckr07.github.io/dugun-planlayacim.html">
+<meta name="theme-color" content="#f6f8ff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#070b18" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SC Mobile Studio">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Düğün Planlayacım – Çevrimdışı Düğün Planlama ve Çeyiz Listesi Uygulaması">
+<meta property="og:description" content="Düğün Planlayacım ile düğün hazırlıklarını tek uygulamada organize et: yapılacaklar, bütçe ve davetli listesi. İnternet gerektirmez, veriler cihazında kalır.">
+<meta property="og:url" content="https://suleymanckr07.github.io/dugun-planlayacim.html">
+<meta property="og:image" content="https://suleymanckr07.github.io/assets/img/og/dugun-planlayacim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Düğün Planlayacım – Çevrimdışı Düğün Planlama ve Çeyiz Listesi Uygulaması">
+<meta name="twitter:description" content="Düğün Planlayacım ile düğün hazırlıklarını tek uygulamada organize et: yapılacaklar, bütçe ve davetli listesi. İnternet gerektirmez, veriler cihazında kalır.">
+<meta name="twitter:image" content="https://suleymanckr07.github.io/assets/img/og/dugun-planlayacim.jpg">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/css/site.css?v=1">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","@id":"https://suleymanckr07.github.io/dugun-planlayacim.html#app","name":"Düğün Planlayacım","url":"https://suleymanckr07.github.io/dugun-planlayacim.html","description":"Düğün Planlayacım ile düğün hazırlıklarını tek uygulamada organize et: yapılacaklar, bütçe ve davetli listesi. İnternet gerektirmez, veriler cihazında kalır.","operatingSystem":"Android","applicationCategory":"LifestyleApplication","image":"https://suleymanckr07.github.io/assets/img/apps/dugun-planlayacim-512.webp","screenshot":["https://suleymanckr07.github.io/assets/img/shots/dugun-planlayacim/1-lg.webp","https://suleymanckr07.github.io/assets/img/shots/dugun-planlayacim/2-lg.webp","https://suleymanckr07.github.io/assets/img/shots/dugun-planlayacim/3-lg.webp","https://suleymanckr07.github.io/assets/img/shots/dugun-planlayacim/4-lg.webp","https://suleymanckr07.github.io/assets/img/shots/dugun-planlayacim/5-lg.webp","https://suleymanckr07.github.io/assets/img/shots/dugun-planlayacim/6-lg.webp","https://suleymanckr07.github.io/assets/img/shots/dugun-planlayacim/7-lg.webp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"author":{"@id":"https://suleymanckr07.github.io/#person"},"publisher":{"@id":"https://suleymanckr07.github.io/#organization"},"inLanguage":"tr"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SC Mobile Studio","item":"https://suleymanckr07.github.io/"},{"@type":"ListItem","position":2,"name":"Uygulamalar","item":"https://suleymanckr07.github.io/#uygulamalar"},{"@type":"ListItem","position":3,"name":"Düğün Planlayacım","item":"https://suleymanckr07.github.io/dugun-planlayacim.html"}]},{"@type":"Organization","@id":"https://suleymanckr07.github.io/#organization","name":"SC Mobile Studio","url":"https://suleymanckr07.github.io/","logo":{"@type":"ImageObject","url":"https://suleymanckr07.github.io/icon-512.png","width":512,"height":512},"founder":{"@id":"https://suleymanckr07.github.io/#person"},"email":"scmobilestudio@gmail.com","sameAs":["https://github.com/suleymanckr07","https://www.linkedin.com/in/suleymancakir0/","https://www.instagram.com/suleymancakir07"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","email":"scmobilestudio@gmail.com","availableLanguage":["tr","en"]}]},{"@type":"Person","@id":"https://suleymanckr07.github.io/#person","name":"Süleyman Çakır","url":"https://suleymanckr07.github.io/","image":"https://suleymanckr07.github.io/assets/img/suleyman-cakir.webp","jobTitle":"Flutter Developer & Software Engineer","worksFor":{"@id":"https://suleymanckr07.github.io/#organization"},"sameAs":["https://www.linkedin.com/in/suleymancakir0/","https://github.com/suleymanckr07","https://www.instagram.com/suleymancakir07"],"knowsAbout":["Flutter","Dart","Firebase","Mobile App Development","iOS","Android","Artificial Intelligence","UI/UX Design"]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Uygulama tamamen ücretsiz mi?","acceptedAnswer":{"@type":"Answer","text":"Evet, Düğün Planlayacım tamamen ücretsizdir. Gizli ücret veya uygulama içi satın alma yoktur."}},{"@type":"Question","name":"Verilerim güvende mi?","acceptedAnswer":{"@type":"Answer","text":"Uygulama internet bağlantısı gerektirmez ve hiçbir veri sunuculara gönderilmez. Tüm verileriniz sadece kendi cihazınızda saklanır."}},{"@type":"Question","name":"Telefonumu değiştirirsem verilerim kaybolur mu?","acceptedAnswer":{"@type":"Answer","text":"Verileriniz sadece cihazınızda saklandığı için telefon değiştirirken verilerinizi manuel olarak yedeklemeniz gerekir."}},{"@type":"Question","name":"Uygulama hangi dilleri destekliyor?","acceptedAnswer":{"@type":"Answer","text":"Düğün Planlayacım şu anda Türkçe dilini desteklemektedir."}}]}]}</script>
 </head>
-
 <body>
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">
-                <img src="images/dugun/dugun.png" alt="Düğün Planlayacım Logo" class="navbar-logo">
-                Düğün Planlayacım
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Ana Sayfa</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#features">Özellikler</a>
-                    </li>
-                    <!-- <li class="nav-item">
-                        <a class="nav-link" href="#screenshots">Ekran Görüntüleri</a>
-                    </li> -->
-                    <li class="nav-item">
-                        <a class="nav-link" href="dugun-planlayacim-privacy.html">Gizlilik Politikası</a>
-                    </li>
-                    <!-- <li class="nav-item">
-                        <a class="nav-link" href="index.html#contact">İletişim</a>
-                    </li> -->
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero-section" style="background: linear-gradient(135deg, #FF5F6D 0%, #FFC371 100%);">
-        <div class="overlay"></div>
-        <div class="container h-100">
-            <div class="row h-100 align-items-center">
-                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
-                    <div class="d-flex align-items-center mb-3">
-                        <img src="images/dugun/dugun.png" alt="Düğün Planlayacım Logo" class="app-logo me-3"
-                            style="width: 60px; height: 60px;">
-                        <h1 class="display-4 fw-bold text-white mb-0">Düğün Planlayacım</h1>
-                    </div>
-                    <p class="lead text-white-50 my-4">
-                        Flutter ile geliştirilmiş, tamamen çevrimdışı çalışan, düğün hazırlıklarınızı kolayca organize
-                        etmenizi sağlayan uygulama. Verileriniz sadece cihazınızda!
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="https://play.google.com/store/apps/details?id=com.sc_my_dowry"
-                            class="btn btn-success btn-lg rounded-pill me-3">
-                            <i class="fab fa-google-play me-2"></i>Google Play'de İndir
-                        </a>
-                        <a href="#features" class="btn btn-outline-light btn-lg rounded-pill">
-                            <i class="fas fa-info-circle me-2"></i>Özellikleri Keşfet
-                        </a>
-                    </div>
-                </div>
-                <div class="col-lg-6 text-center d-none d-lg-block" data-aos="fade-left" data-aos-duration="1000">
-                    <img src="images/dugun/1.png" alt="Düğün Planlayacım Ana Ekran"
-                        class="img-fluid rounded-3 shadow-lg" style="max-height: 500px;">
-                </div>
-            </div>
-        </div>
-        <div class="wave-bottom">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-                <path fill="#ffffff" fill-opacity="1"
-                    d="M0,192L48,176C96,160,192,128,288,133.3C384,139,480,181,576,176C672,171,768,117,864,112C960,107,1056,149,1152,154.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z">
-                </path>
-            </svg>
-        </div>
-    </section>
-
-    <!-- App Description Section -->
-    <section id="about-app" class="py-5">
-        <div class="container py-4">
-            <div class="row">
-                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up" data-aos-duration="800">
-                    <h2 class="section-title">Düğün Planlayacım <span class="highlight">Hakkında</span></h2>
-                    <p class="lead mb-4">
-                        Flutter ile geliştirilen, %100 çevrimdışı çalışan düğün planlama uygulaması.
-                    </p>
-                    <p>
-                        Düğün hazırlıkları stresli ve karmaşık olabilir. Çeyiz listesi, davetli listesi, yapılacaklar
-                        listesi derken bir sürü detayı takip etmek zorunda kalırsınız. Düğün Planlayacım tam da bu
-                        noktada devreye girerek tüm düğün hazırlıklarınızı tek bir uygulamada organize etmenizi sağlar.
-                        İnternet bağlantısı gerektirmeden tamamen offline çalışan bu uygulama ile verilerinizin
-                        gizliliği de %100 güvence altındadır.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Section -->
-    <section id="features" class="py-5 bg-light">
-        <div class="container py-4">
-            <h2 class="section-title text-center mb-5">Öne Çıkan <span class="highlight">Özellikler</span></h2>
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-duration="600">
-                    <div class="card feature-card h-100 border-0 shadow-sm">
-                        <div class="card-body text-center p-4">
-                            <div class="feature-icon-container mb-4"
-                                style="background: linear-gradient(135deg, #FF5F6D 0%, #FFC371 100%);">
-                                <i class="fas fa-tasks feature-icon"></i>
-                            </div>
-                            <h4>Görev Yönetimi</h4>
-                            <p>Düğün hazırlık sürecindeki tüm görevleri listeleme, kategorilere ayırma ve tamamlandıkça
-                                işaretleme imkanı sunar.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="100">
-                    <div class="card feature-card h-100 border-0 shadow-sm">
-                        <div class="card-body text-center p-4">
-                            <div class="feature-icon-container mb-4"
-                                style="background: linear-gradient(135deg, #FF5F6D 0%, #FFC371 100%);">
-                                <i class="fas fa-money-bill-wave feature-icon"></i>
-                            </div>
-                            <h4>Bütçe Yönetimi</h4>
-                            <p>Düğün bütçenizi kategorilere ayırarak takip edin. Harcamalarınızı kaydedin ve kalan
-                                bütçenizi anlık olarak görün.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="200">
-                    <div class="card feature-card h-100 border-0 shadow-sm">
-                        <div class="card-body text-center p-4">
-                            <div class="feature-icon-container mb-4"
-                                style="background: linear-gradient(135deg, #FF5F6D 0%, #FFC371 100%);">
-                                <i class="fas fa-users feature-icon"></i>
-                            </div>
-                            <h4>Davetli Listesi</h4>
-                            <p>Düğününüze davet edeceğiniz kişileri listeleyin, iletişim bilgilerini kaydedin ve davet
-                                durumlarını takip edin.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="300">
-                    <div class="card feature-card h-100 border-0 shadow-sm">
-                        <div class="card-body text-center p-4">
-                            <div class="feature-icon-container mb-4"
-                                style="background: linear-gradient(135deg, #FF5F6D 0%, #FFC371 100%);">
-                                <i class="fas fa-shield-alt feature-icon"></i>
-                            </div>
-                            <h4>%100 Gizlilik</h4>
-                            <p>İnternet bağlantısı gerektirmez ve hiçbir veri toplamaz. Tüm verileriniz sadece kendi
-                                cihazınızda saklanır.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Screenshots Section -->
-    <section id="screenshots" class="py-5">
-        <div class="container py-4">
-            <h2 class="section-title text-center mb-5">Uygulama <span class="highlight">Görüntüleri</span></h2>
-            <div class="row g-4">
-                <div class="col-md-3" data-aos="fade-up" data-aos-duration="800">
-                    <div class="screenshot-container">
-                        <a href="images/dugun/1.png" class="glightbox"
-                            data-glightbox="title: Düğün Planlayacım Ana Ekran">
-                            <img src="images/dugun/1.png" alt="Düğün Planlayacım Ana Ekran"
-                                class="img-fluid rounded-3 shadow">
-                        </a>
-                    </div>
-                </div>
-                <div class="col-md-3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
-                    <div class="screenshot-container">
-                        <a href="images/dugun/2.png" class="glightbox"
-                            data-glightbox="title: Düğün Planlayacım Görevler">
-                            <img src="images/dugun/2.png" alt="Düğün Planlayacım Görevler"
-                                class="img-fluid rounded-3 shadow">
-                        </a>
-                    </div>
-                </div>
-                <div class="col-md-3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
-                    <div class="screenshot-container">
-                        <a href="images/dugun/3.png" class="glightbox" data-glightbox="title: Düğün Planlayacım Bütçe">
-                            <img src="images/dugun/3.png" alt="Düğün Planlayacım Bütçe"
-                                class="img-fluid rounded-3 shadow">
-                        </a>
-                    </div>
-                </div>
-                <div class="col-md-3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
-                    <div class="screenshot-container">
-                        <a href="images/dugun/4.png" class="glightbox"
-                            data-glightbox="title: Düğün Planlayacım Davetliler">
-                            <img src="images/dugun/4.png" alt="Düğün Planlayacım Davetliler"
-                                class="img-fluid rounded-3 shadow">
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="row g-4 mt-2">
-                <div class="col-md-3" data-aos="fade-up" data-aos-duration="800">
-                    <div class="screenshot-container">
-                        <a href="images/dugun/5.png" class="glightbox"
-                            data-glightbox="title: Düğün Planlayacım Ayarlar">
-                            <img src="images/dugun/5.png" alt="Düğün Planlayacım Ayarlar"
-                                class="img-fluid rounded-3 shadow">
-                        </a>
-                    </div>
-                </div>
-                <div class="col-md-3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
-                    <div class="screenshot-container">
-                        <a href="images/dugun/6.png" class="glightbox"
-                            data-glightbox="title: Düğün Planlayacım Harcamalar">
-                            <img src="images/dugun/6.png" alt="Düğün Planlayacım Harcamalar"
-                                class="img-fluid rounded-3 shadow">
-                        </a>
-                    </div>
-                </div>
-                <div class="col-md-3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
-                    <div class="screenshot-container">
-                        <a href="images/dugun/7.png" class="glightbox"
-                            data-glightbox="title: Düğün Planlayacım İstatistikler">
-                            <img src="images/dugun/7.png" alt="Düğün Planlayacım İstatistikler"
-                                class="img-fluid rounded-3 shadow">
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- How It Works Section -->
-    <section id="how-it-works" class="py-5 bg-light">
-        <div class="container py-4">
-            <h2 class="section-title text-center mb-5">Nasıl <span class="highlight">Çalışır?</span></h2>
-            <div class="row g-4">
-                <div class="col-md-4" data-aos="fade-up" data-aos-duration="800">
-                    <div class="card h-100 border-0 shadow-sm">
-                        <div class="card-body text-center p-4">
-                            <div class="step-number"
-                                style="background: linear-gradient(135deg, #FF5F6D 0%, #FFC371 100%);">1</div>
-                            <h4 class="mt-4">Uygulama İndirin</h4>
-                            <p>Google Play'den Düğün Planlayacım uygulamasını indirin. İnternet bağlantısı sadece
-                                indirme için gereklidir.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
-                    <div class="card h-100 border-0 shadow-sm">
-                        <div class="card-body text-center p-4">
-                            <div class="step-number"
-                                style="background: linear-gradient(135deg, #FF5F6D 0%, #FFC371 100%);">2</div>
-                            <h4 class="mt-4">Bilgilerinizi Girin</h4>
-                            <p>Düğün tarihinizi, bütçenizi, davetli listenizi ve yapılacak işleri girin. Tüm bilgiler
-                                sadece cihazınızda saklanır.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
-                    <div class="card h-100 border-0 shadow-sm">
-                        <div class="card-body text-center p-4">
-                            <div class="step-number"
-                                style="background: linear-gradient(135deg, #FF5F6D 0%, #FFC371 100%);">3</div>
-                            <h4 class="mt-4">Düğününüzü Planlayın</h4>
-                            <p>Yapılacaklar listesini takip edin, harcamalarınızı izleyin ve davetlilerinizi yönetin.
-                                Düğün gününe hazır olun!</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="py-5">
-        <div class="container py-4">
-            <h2 class="section-title text-center mb-5">Kullanıcı <span class="highlight">Yorumları</span></h2>
-            <div class="row g-4">
-                <div class="col-md-4" data-aos="fade-up" data-aos-duration="800">
-                    <div class="card testimonial-card h-100 border-0 shadow-sm">
-                        <div class="card-body p-4">
-                            <div class="rating mb-3">
-                                <i class="fas fa-star text-warning"></i>
-                                <i class="fas fa-star text-warning"></i>
-                                <i class="fas fa-star text-warning"></i>
-                                <i class="fas fa-star text-warning"></i>
-                                <i class="fas fa-star text-warning"></i>
-                            </div>
-                            <p class="testimonial-text">"Düğünümüzü organize ederken bu uygulama hayatımızı kurtardı.
-                                Her detayı takip edebildik ve hiçbir şeyi unutmadık. Reklamsız ve tamamen ücretsiz
-                                olması da harika."</p>
-                            <div class="testimonial-author mt-4">
-                                <h5 class="mb-1">Ayşe K.</h5>
-                                <small class="text-muted">Yeni Gelin</small>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
-                    <div class="card testimonial-card h-100 border-0 shadow-sm">
-                        <div class="card-body p-4">
-                            <div class="rating mb-3">
-                                <i class="fas fa-star text-warning"></i>
-                                <i class="fas fa-star text-warning"></i>
-                                <i class="fas fa-star text-warning"></i>
-                                <i class="fas fa-star text-warning"></i>
-                                <i class="fas fa-star text-warning"></i>
-                            </div>
-                            <p class="testimonial-text">"Çeyiz listemi ve alışveriş planımı bu uygulamada tutuyorum.
-                                İnternet gerektirmemesi ve verilerin sadece telefonumda kalması benim için çok önemli.
-                                Kesinlikle tavsiye ediyorum."</p>
-                            <div class="testimonial-author mt-4">
-                                <h5 class="mb-1">Zeynep M.</h5>
-                                <small class="text-muted">Nişanlı</small>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
-                    <div class="card testimonial-card h-100 border-0 shadow-sm">
-                        <div class="card-body p-4">
-                            <div class="rating mb-3">
-                                <i class="fas fa-star text-warning"></i>
-                                <i class="fas fa-star text-warning"></i>
-                                <i class="fas fa-star text-warning"></i>
-                                <i class="fas fa-star text-warning"></i>
-                                <i class="fas fa-star-half-alt text-warning"></i>
-                            </div>
-                            <p class="testimonial-text">"Kızımın düğünü için kullanıyoruz. Bütçe takibi özelliği ile
-                                harcamaları kontrol altında tutabiliyoruz. Basit ve anlaşılır bir arayüzü var,
-                                kullanması çok kolay."</p>
-                            <div class="testimonial-author mt-4">
-                                <h5 class="mb-1">Mehmet Y.</h5>
-                                <small class="text-muted">Gelin Babası</small>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Privacy Features -->
-    <section id="privacy" class="py-5 bg-light">
-        <div class="container py-4">
-            <h2 class="section-title text-center mb-5">Gizlilik <span class="highlight">Özellikleri</span></h2>
-            <div class="row align-items-center">
-                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="800">
-                    <div class="privacy-features">
-                        <div class="d-flex align-items-start mb-4">
-                            <div class="feature-icon-small me-3 bg-success text-white rounded-circle">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <div>
-                                <h5>İnternet Bağlantısı Gerektirmez</h5>
-                                <p>Uygulama tamamen çevrimdışı çalışır, kullanmak için internet bağlantısına ihtiyaç
-                                    duymazsınız.</p>
-                            </div>
-                        </div>
-                        <div class="d-flex align-items-start mb-4">
-                            <div class="feature-icon-small me-3 bg-success text-white rounded-circle">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <div>
-                                <h5>Veri Toplamaz</h5>
-                                <p>Hiçbir kişisel veriniz toplanmaz veya sunuculara gönderilmez. Tüm verileriniz sadece
-                                    sizin cihazınızda saklanır.</p>
-                            </div>
-                        </div>
-                        <div class="d-flex align-items-start mb-4">
-                            <div class="feature-icon-small me-3 bg-success text-white rounded-circle">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <div>
-                                <h5>Reklam İçermez</h5>
-                                <p>Tamamen reklamsız bir deneyim sunar. Hiçbir reklam gösterilmez ve reklam takip
-                                    sistemleri kullanılmaz.</p>
-                            </div>
-                        </div>
-                        <div class="d-flex align-items-start">
-                            <div class="feature-icon-small me-3 bg-success text-white rounded-circle">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <div>
-                                <h5>Özel İzin Talep Etmez</h5>
-                                <p>Uygulama, cihazınızdan hiçbir özel izin talep etmez. Sadece temel depolama izni
-                                    kullanılır.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 mb-4 mb-lg-0 text-center" data-aos="fade-left" data-aos-duration="800">
-                    <img src="images/dugun/kilit.png" alt="Gizlilik" class="img-fluid rounded-3 shadow-lg"
-                        style="max-height: 350px;">
-                    <div class="mt-4">
-                        <a href="dugun-planlayacim-privacy.html" class="btn btn-danger btn-lg rounded-pill">
-                            <i class="fas fa-shield-alt me-2"></i>Gizlilik Politikasını Görüntüle
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section id="faq" class="py-5">
-        <div class="container py-4">
-            <h2 class="section-title text-center mb-5">Sık Sorulan <span class="highlight">Sorular</span></h2>
-            <div class="row">
-                <div class="col-lg-8 mx-auto">
-                    <div class="accordion" id="faqAccordion">
-                        <div class="accordion-item border-0 mb-3 shadow-sm">
-                            <h2 class="accordion-header" id="headingOne">
-                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
-                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                    Uygulama tamamen ücretsiz mi?
-                                </button>
-                            </h2>
-                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
-                                data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Evet, Düğün Planlayacım uygulaması tamamen ücretsizdir. Hiçbir gizli ücret veya
-                                    uygulama içi satın alma yoktur. Tüm özelliklerinden sınırsız olarak
-                                    faydalanabilirsiniz.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item border-0 mb-3 shadow-sm">
-                            <h2 class="accordion-header" id="headingTwo">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                    Verilerim güvende mi?
-                                </button>
-                            </h2>
-                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
-                                data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Evet, verileriniz tamamen güvende. Uygulama internet bağlantısı gerektirmez ve
-                                    hiçbir veri sunuculara gönderilmez. Tüm verileriniz sadece kendi cihazınızda
-                                    saklanır ve başka hiç kimse tarafından erişilemez.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item border-0 mb-3 shadow-sm">
-                            <h2 class="accordion-header" id="headingThree">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                    Telefonumu değiştirirsem verilerim kaybolur mu?
-                                </button>
-                            </h2>
-                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
-                                data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Verileriniz sadece cihazınızda saklandığı için, telefon değişikliği durumunda
-                                    verilerinizi manuel olarak yedeklemeniz gerekir. Ancak yakında Google Drive ile
-                                    yedekleme özelliği de eklenecektir.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item border-0 mb-3 shadow-sm">
-                            <h2 class="accordion-header" id="headingFour">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                    data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                                    Uygulama hangi dilleri destekliyor?
-                                </button>
-                            </h2>
-                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
-                                data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Düğün Planlayacım şu anda Türkçe dilini desteklemektedir. Yakında İngilizce, Almanca
-                                    ve Arapça dil desteği de eklenecektir.
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Download Section -->
-    <section id="download" class="py-5"
-        style="background: linear-gradient(135deg, #FF5F6D 0%, #FFC371 100%); color: white;">
-        <div class="container py-4 text-center">
-            <div data-aos="zoom-in" data-aos-duration="800">
-                <h2 class="mb-4">Hemen İndirin, Düğün Hazırlıklarınızı Kolaylaştırın!</h2>
-                <p class="lead mb-5">Google Play'den ücretsiz olarak indirebilirsiniz.</p>
-                <a href="https://play.google.com/store/apps/details?id=com.sc_my_dowry"
-                    class="btn btn-lg btn-light rounded-pill">
-                    <i class="fab fa-google-play me-2"></i>Google Play'de İndir
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="py-4 bg-dark text-white">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                    <img src="images/dugun/dugun.png" alt="Düğün Planlayacım Logo" class="footer-logo me-2" width="30">
-                    <span>&copy; 2026 Düğün Planlayacım. Tüm Hakları Saklıdır.</span>
-                </div>
-                <div class="col-md-6 text-center text-md-end">
-                    <a href="#" class="btn btn-outline-light btn-sm rounded-circle back-to-top">
-                        <i class="fas fa-arrow-up"></i>
-                    </a>
-                </div>
-            </div>
-            <div class="row mt-3">
-                <div class="col-12 text-center">
-                    <ul class="list-inline mb-0">
-                        <li class="list-inline-item">
-                            <a href="index.html" class="text-white-50 text-decoration-none">Ana Sayfa</a>
-                        </li>
-                        <li class="list-inline-item">
-                            <span class="text-white-50">|</span>
-                        </li>
-                        <li class="list-inline-item">
-                            <a href="woo.html" class="text-white-50 text-decoration-none">Turistly</a>
-                        </li>
-                        <li class="list-inline-item">
-                            <span class="text-white-50">|</span>
-                        </li>
-                        <li class="list-inline-item">
-                            <a href="dugun-planlayacim.html" class="text-white-50 text-decoration-none">Düğün
-                                Planlayacım</a>
-                        </li>
-                        <li class="list-inline-item">
-                            <span class="text-white-50">|</span>
-                        </li>
-                        <li class="list-inline-item">
-                            <a href="dugun-planlayacim-privacy.html" class="text-white-50 text-decoration-none">Gizlilik
-                                Politikası</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="row mt-3">
-                <div class="col-12 text-center">
-                    <small class="text-white-50">Düğün Planlayacım, Flutter ile geliştirilmiş %100 offline düğün
-                        planlama uygulamasıdır. <a href="index.html" class="text-white-50">Süleyman Çakır</a> tarafından
-                        tasarlanmıştır.</small>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
-    <script src="js/main.js"></script>
-    <script>
-        // Initialize AOS
-        AOS.init();
-
-        // Initialize GLightbox
-        const lightbox = GLightbox({
-            touchNavigation: true,
-            loop: true,
-            autoplayVideos: true
-        });
-    </script>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="./" aria-label="SC Mobile Studio — Ana sayfa">
+      <img src="assets/img/studio-mark.webp" width="36" height="36" alt="">
+      <span>SC Mobile Studio<small>Süleyman Çakır</small></span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="./#uygulamalar" aria-current="page">Uygulamalar</a></li>
+      <li><a href="./#hakkimda">Hakkımda</a></li>
+      <li><a href="./#iletisim">İletişim</a></li>
+    </ul>
+    <div class="nav-tools">
+      <a class="icon-btn" href="en/" hreflang="en" lang="en" title="English">EN</a>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Açık/koyu tema"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class=moon><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class=sun><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button class="icon-btn menu-btn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="nav-links"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero app-hero" style="--accent:#db2777">
+  <div class="container hero-grid">
+    <div>
+      <nav class="crumbs" aria-label="breadcrumb"><ol><li><a href="./">Ana sayfa</a></li><li><a href="./#uygulamalar">Uygulamalar</a></li><li aria-current="page">Düğün Planlayacım</li></ol></nav>
+      <div class="app-head"><img src="assets/img/apps/dugun-planlayacim.webp" width="96" height="96" alt="Düğün Planlayacım uygulama simgesi" fetchpriority="high"></div>
+      <h1>Düğün Planlayacım</h1>
+      <p class="lead">Tamamen çevrimdışı çalışan düğün planlama uygulaması. Çeyiz listesi, davetliler, yapılacaklar derken düğün hazırlıkları karmaşık olabilir. Düğün Planlayacım hepsini tek uygulamada toplar ve tamamen çevrimdışı çalışır.</p>
+      <div class="chips"><span class="chip">Yaşam</span><span class="chip">Android</span><span class="chip">Ücretsiz</span></div>
+      <div class="btn-row"><a class="btn btn-primary" href="#ozellikler">Özellikler</a><a class="btn btn-ghost" href="dugun-planlayacim-privacy.html">Gizlilik Politikası</a></div>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <div class="phone"><img src="assets/img/shots/dugun-planlayacim/2.webp" width="480" height="853" alt="" loading="lazy"></div>
+      <div class="phone"><img src="assets/img/shots/dugun-planlayacim/1.webp" width="480" height="853" alt="" fetchpriority="high"></div>
+      <div class="phone"><img src="assets/img/shots/dugun-planlayacim/3.webp" width="480" height="853" alt="" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+<section id="ozellikler" class="alt" style="--accent:#db2777">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Özellikler</span><h2>Düğün Planlayacım ile neler yapabilirsin?</h2></div>
+    <div class="feature-grid"><div class="feature reveal"><span class="ficon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></span><div><h3>Görev yönetimi</h3><p>Hazırlık görevlerini listele, kategorilere ayır, tamamlandıkça işaretle.</p></div></div><div class="feature reveal"><span class="ficon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4"/><path d="M4 6v12a2 2 0 0 0 2 2h14v-4"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg></span><div><h3>Bütçe yönetimi</h3><p>Bütçeni kategorilere ayır, harcamaları kaydet, kalanı anında gör.</p></div></div><div class="feature reveal"><span class="ficon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M16 3.1a4 4 0 0 1 0 7.8M22 21a7 7 0 0 0-5-6.7"/></svg></span><div><h3>Davetli listesi</h3><p>Davetlileri ve iletişim bilgilerini kaydet, davet durumlarını takip et.</p></div></div><div class="feature reveal"><span class="ficon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20M8.5 16.4a5 5 0 0 1 7 0M2 8.8a15 15 0 0 1 4.2-2.7M10.7 5.1A15 15 0 0 1 22 8.8M5 12.9a10 10 0 0 1 5.2-2.8M16.9 12.2a10 10 0 0 1 2 .7M12 20h.01"/></svg></span><div><h3>İnternet gerektirmez</h3><p>Uygulama tamamen çevrimdışı çalışır.</p></div></div><div class="feature reveal"><span class="ficon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><div><h3>%100 gizlilik</h3><p>Hiçbir veri toplanmaz, her şey sadece cihazında saklanır.</p></div></div><div class="feature reveal"><span class="ficon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><div><h3>Reklamsız</h3><p>Reklam ve reklam takip sistemi kullanılmaz.</p></div></div></div>
+    
+  </div>
+</section>
+<section id="ekran-goruntuleri">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow" style="--accent:#db2777">Ekran görüntüleri</span><h2>Ekran görüntüleri</h2></div>
+    <div class="gallery" style="--ar:9/16"><button type="button" data-full="assets/img/shots/dugun-planlayacim/1-lg.webp"><img src="assets/img/shots/dugun-planlayacim/1.webp" width="480" height="853" alt="Düğün Planlayacım ekran görüntüsü 1" loading="lazy"></button><button type="button" data-full="assets/img/shots/dugun-planlayacim/2-lg.webp"><img src="assets/img/shots/dugun-planlayacim/2.webp" width="480" height="853" alt="Düğün Planlayacım ekran görüntüsü 2" loading="lazy"></button><button type="button" data-full="assets/img/shots/dugun-planlayacim/3-lg.webp"><img src="assets/img/shots/dugun-planlayacim/3.webp" width="480" height="853" alt="Düğün Planlayacım ekran görüntüsü 3" loading="lazy"></button><button type="button" data-full="assets/img/shots/dugun-planlayacim/4-lg.webp"><img src="assets/img/shots/dugun-planlayacim/4.webp" width="480" height="853" alt="Düğün Planlayacım ekran görüntüsü 4" loading="lazy"></button><button type="button" data-full="assets/img/shots/dugun-planlayacim/5-lg.webp"><img src="assets/img/shots/dugun-planlayacim/5.webp" width="480" height="853" alt="Düğün Planlayacım ekran görüntüsü 5" loading="lazy"></button><button type="button" data-full="assets/img/shots/dugun-planlayacim/6-lg.webp"><img src="assets/img/shots/dugun-planlayacim/6.webp" width="480" height="853" alt="Düğün Planlayacım ekran görüntüsü 6" loading="lazy"></button><button type="button" data-full="assets/img/shots/dugun-planlayacim/7-lg.webp"><img src="assets/img/shots/dugun-planlayacim/7.webp" width="480" height="853" alt="Düğün Planlayacım ekran görüntüsü 7" loading="lazy"></button></div>
+    <div class="links-list" style="margin-top:28px;--accent:#db2777"><a href="dugun-planlayacim-privacy.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Gizlilik Politikası</a><a href="mailto:scmobilestudio@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Destek: scmobilestudio@gmail.com</a></div>
+  </div>
+</section>
+<section class="faq"><div class="container" style="max-width:820px"><div class="section-head"><h2>Sık sorulan sorular</h2></div><details><summary>Uygulama tamamen ücretsiz mi?</summary><p>Evet, Düğün Planlayacım tamamen ücretsizdir. Gizli ücret veya uygulama içi satın alma yoktur.</p></details><details><summary>Verilerim güvende mi?</summary><p>Uygulama internet bağlantısı gerektirmez ve hiçbir veri sunuculara gönderilmez. Tüm verileriniz sadece kendi cihazınızda saklanır.</p></details><details><summary>Telefonumu değiştirirsem verilerim kaybolur mu?</summary><p>Verileriniz sadece cihazınızda saklandığı için telefon değiştirirken verilerinizi manuel olarak yedeklemeniz gerekir.</p></details><details><summary>Uygulama hangi dilleri destekliyor?</summary><p>Düğün Planlayacım şu anda Türkçe dilini desteklemektedir.</p></details></div></section>
+<section class="alt">
+  <div class="container">
+    <div class="section-head"><h2>Diğer uygulamalarımız</h2></div>
+    <div class="apps-grid"><article class="app-card reveal" style="--accent:#2563eb">
+  <div class="app-top"><img class="app-icon" src="assets/img/apps/gunluk-bilgi.webp" width="68" height="68" alt="Günlük Bilgi uygulama simgesi" loading="lazy">
+    <div><h3><a class="stretched" href="daily-information.html">Günlük Bilgi – Yeni Bilgiler</a></h3><div class="chips"><span class="chip">Genel kültür</span><span class="chip">iOS ve Android</span></div></div></div>
+  <p>Her gün yeni bilgi kartları, makaleler, günün sözü, mini quiz ve IQ testiyle genel kültürünü geliştir.</p>
+  <span class="more">Detaylar</span>
+  <div class="stores"><a class="mini-store" href="https://apps.apple.com/tr/app/g%C3%BCnl%C3%BCk-bilgi-yeni-bilgiler/id6749371652" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.27 1.23-2.51 1.25-2.57-.03-.01-2.39-.92-2.41-3.63zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg> App Store</a><a class="mini-store" href="https://play.google.com/store/apps/details?id=com.sc.daily_information" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#34A853" d="M3.6 2.2 13.3 12l-9.7 9.8c-.36-.2-.6-.6-.6-1.07V3.27c0-.47.24-.87.6-1.07z"/><path fill="#FBBC04" d="m16.6 15.3-3.3-3.3 3.3-3.3 3.7 2.1c.93.53.93 1.87 0 2.4z"/><path fill="#4285F4" d="M16.6 15.3 13.3 12l-9.7 9.8c.33.18.75.2 1.13-.02z"/><path fill="#EA4335" d="M16.6 8.7 4.73 2.02c-.38-.22-.8-.2-1.13-.02l9.7 9.8z"/></svg> Google Play</a></div>
+</article>
+<article class="app-card reveal" style="--accent:#f97316">
+  <div class="app-top"><img class="app-icon" src="assets/img/apps/kare.webp" width="68" height="68" alt="Kare uygulama simgesi" loading="lazy">
+    <div><h3><a class="stretched" href="watched.html">Kare – Film &amp; Dizi Takip</a></h3><div class="chips"><span class="chip">Film &amp; dizi</span><span class="chip">iOS ve Android</span></div></div></div>
+  <p>İzlediğin film ve dizileri kaydet, yorumla, trendleri ve yeni çıkan yapımları keşfet.</p>
+  <span class="more">Detaylar</span>
+  <div class="stores"><a class="mini-store" href="https://apps.apple.com/tr/app/kare-film-dizi-takip/id6749468704" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.27 1.23-2.51 1.25-2.57-.03-.01-2.39-.92-2.41-3.63zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg> App Store</a><a class="mini-store" href="https://play.google.com/store/apps/details?id=com.sc.watched" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#34A853" d="M3.6 2.2 13.3 12l-9.7 9.8c-.36-.2-.6-.6-.6-1.07V3.27c0-.47.24-.87.6-1.07z"/><path fill="#FBBC04" d="m16.6 15.3-3.3-3.3 3.3-3.3 3.7 2.1c.93.53.93 1.87 0 2.4z"/><path fill="#4285F4" d="M16.6 15.3 13.3 12l-9.7 9.8c.33.18.75.2 1.13-.02z"/><path fill="#EA4335" d="M16.6 8.7 4.73 2.02c-.38-.22-.8-.2-1.13-.02l9.7 9.8z"/></svg> Google Play</a></div>
+</article>
+<article class="app-card reveal" style="--accent:#16a34a">
+  <div class="app-top"><img class="app-icon" src="assets/img/apps/halisaha.webp" width="68" height="68" alt="Halısaha Kadrom uygulama simgesi" loading="lazy">
+    <div><h3><a class="stretched" href="football-team.html">Halısaha Kadrom – Takımını Kur</a></h3><div class="chips"><span class="chip">Spor</span><span class="chip">iOS ve Android</span></div></div></div>
+  <p>Arkadaşlarınla maç kadrosu kur, takımları adil şekilde ayır, maçı organize et ve kadroyu paylaş.</p>
+  <span class="more">Detaylar</span>
+  <div class="stores"><a class="mini-store" href="https://apps.apple.com/tr/app/hal%C4%B1saha-kadrom-tak%C4%B1m%C4%B1n%C4%B1-kur/id6749378738" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.27 1.23-2.51 1.25-2.57-.03-.01-2.39-.92-2.41-3.63zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg> App Store</a><a class="mini-store" href="https://play.google.com/store/apps/details?id=com.sc.football_team" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#34A853" d="M3.6 2.2 13.3 12l-9.7 9.8c-.36-.2-.6-.6-.6-1.07V3.27c0-.47.24-.87.6-1.07z"/><path fill="#FBBC04" d="m16.6 15.3-3.3-3.3 3.3-3.3 3.7 2.1c.93.53.93 1.87 0 2.4z"/><path fill="#4285F4" d="M16.6 15.3 13.3 12l-9.7 9.8c.33.18.75.2 1.13-.02z"/><path fill="#EA4335" d="M16.6 8.7 4.73 2.02c-.38-.22-.8-.2-1.13-.02l9.7 9.8z"/></svg> Google Play</a></div>
+</article></div>
+  </div>
+</section>
+<dialog class="lightbox" id="lightbox" aria-label="Ekran görüntüleri"><img src="data:," alt=""><form method="dialog"><button class="icon-btn" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form></dialog>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="./"><img src="assets/img/studio-mark.webp" width="36" height="36" alt="" loading="lazy"><span>SC Mobile Studio<small>Süleyman Çakır</small></span></a>
+        <p style="margin-top:14px">Süleyman Çakır’ın mobil uygulama stüdyosu. Flutter ile Türkiye’den geliştirildi.</p>
+      </div>
+      <div><h4>Uygulamalar</h4><ul><li><a href="daily-information.html">Günlük Bilgi</a></li><li><a href="watched.html">Kare</a></li><li><a href="football-team.html">Halısaha Kadrom</a></li><li><a href="confess.html">İtirafım Var</a></li><li><a href="woo.html">Turistly</a></li></ul></div>
+      <div><h4>Gizlilik ve şartlar</h4><ul><li><a href="daily-information-privacy.html">Günlük Bilgi · Gizlilik</a></li><li><a href="watched-privacy.html">Kare · Gizlilik</a></li><li><a href="football-privacy.html">Halısaha Kadrom · Gizlilik</a></li><li><a href="confess-privacy.html">İtirafım Var · Gizlilik</a></li><li><a href="privacy-policy.html">Turistly · Gizlilik</a></li></ul></div>
+      <div><h4>İletişim</h4><ul>
+        <li><a href="mailto:suleymancakirxr@gmail.com">suleymancakirxr@gmail.com</a></li>
+        <li><a href="mailto:scmobilestudio@gmail.com">scmobilestudio@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/suleymancakir0/" rel="me noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="https://github.com/suleymanckr07" rel="me noopener" target="_blank">GitHub</a></li>
+        <li><a href="https://www.instagram.com/suleymancakir07" rel="me noopener" target="_blank">Instagram</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-bottom"><span>© <span id="year">2026</span> SC Mobile Studio · Süleyman Çakır. Tüm hakları saklıdır.</span><span>Flutter · Dart · Firebase</span></div>
+  </div>
+</footer>
+<script src="assets/js/site.js?v=1" defer></script>
 </body>
-
 </html>

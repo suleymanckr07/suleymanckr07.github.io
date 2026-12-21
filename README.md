@@ -1,70 +1,22 @@
-# Turistly Website
+# SC Mobile Studio — suleymanckr07.github.io
 
-Welcome to the Turistly website! This project is designed to showcase the Turistly social media application, highlighting its features, providing information about the app, and offering download links.
+Süleyman Çakır'ın mobil uygulama stüdyosu **SC Mobile Studio**'nun web sitesi. GitHub Pages ile yayınlanır: https://suleymanckr07.github.io
 
-## Project Structure
+## Yapı
 
-The project is organized as follows:
+- `index.html` — ana sayfa (uygulamalar, hizmetler, hakkımda, iletişim)
+- `daily-information.html`, `watched.html`, `football-team.html`, `confess.html`, `woo.html` — App Store / Google Play'deki uygulamaların sayfaları
+- `kira-takip.html`, `dugun-planlayacim.html` — Android projeleri
+- `en/` — İngilizce sürüm (ana sayfa ve yayındaki uygulamalar)
+- `*-privacy.html`, `privacy-policy.html`, `terms-of-service.html`, `child-safety.html` — mağaza sayfalarının bağlantı verdiği politika sayfaları (adresleri değiştirmeyin)
+- `assets/css/site.css`, `assets/js/site.js` — tüm sayfaların ortak stili ve küçük betikleri (framework yok)
+- `assets/img/` — optimize edilmiş WebP görseller, paylaşım (Open Graph) görselleri ve simgeler
+- `images/` — orijinal görseller (`data/other_apps.json` buradaki logoları kullanır)
+- `sitemap.xml`, `robots.txt`, `site.webmanifest`, `404.html` — SEO ve PWA dosyaları
+- `data/other_apps.json`, `iq_questions.json`, `app-ads.txt` — uygulamaların kullandığı dosyalar, olduğu gibi kalmalı
 
-```
-woo-ai-website
-├── css
-│   ├── bootstrap.min.css       # Minified Bootstrap CSS
-│   ├── style.css               # Custom styles for the website
-│   └── animations.css          # CSS animations for enhanced visuals
-├── js
-│   ├── bootstrap.min.js        # Minified Bootstrap JavaScript
-│   ├── main.js                 # Custom JavaScript for functionality
-│   └── animations.js           # JavaScript for triggering animations
-├── images
-│   ├── logo.svg                # Logo for the Turistly application
-│   ├── hero-banner.svg         # Hero banner image for the homepage
-│   ├── app-screenshot.svg      # Screenshot of the Turistly application
-│   ├── download-badges
-│   │   ├── app-store.svg       # Badge for the Apple App Store
-│   │   └── google-play.svg     # Badge for the Google Play Store
-│   └── features
-│       ├── ai-feature.svg      # AI features illustration
-│       ├── social-feature.svg   # Social features illustration
-│       ├── map-feature.svg      # Map features illustration
-│       └── events-feature.svg    # Events features illustration
-├── index.html                  # Main HTML file for the homepage
-├── features.html               # Detailed information about app features
-├── about.html                  # Information about the Turistly application
-├── contact.html                # Contact form or information
-├── privacy-policy.html         # Privacy policy details
-├── terms-of-service.html       # Terms of service for using the app
-└── README.md                   # Project documentation
-```
+## Yeni uygulama eklerken
 
-## Features
-
-- **User-Friendly Interface**: The Turistly application offers an intuitive and engaging user experience.
-- **Social Features**: Users can connect, share content, and interact with their community.
-- **AI Capabilities**: Advanced AI features enhance user engagement and content discovery.
-- **Event Management**: Users can create and participate in community events.
-- **Map Integration**: Visualize events and activities on an interactive map.
-
-## Getting Started
-
-To get started with the Turistly website:
-
-1. Clone the repository:
-   ```
-   git clone <repository-url>
-   ```
-
-2. Navigate to the project directory:
-   ```
-   cd woo-ai-website
-   ```
-
-3. Open `index.html` in your web browser to view the homepage.
-
-## Contributing
-
-Contributions are welcome! If you have suggestions or improvements, please submit a pull request.
-
-## License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
+1. İkon ve ekran görüntülerini `assets/img/apps/` ve `assets/img/shots/<uygulama>/` altına WebP olarak ekleyin.
+2. Var olan bir uygulama sayfasını kopyalayıp metinleri, mağaza bağlantılarını ve JSON-LD bilgisini güncelleyin.
+3. Ana sayfadaki uygulama kartlarına ve `sitemap.xml`'e yeni sayfayı ekleyin.
