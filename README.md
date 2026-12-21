@@ -6,7 +6,7 @@ Süleyman Çakır'ın mobil uygulama ve web stüdyosu **SC Studio**'nun web site
 
 - `index.html` — ana sayfa (uygulamalar, hizmetler, hakkımda, iletişim)
 - `daily-information.html`, `watched.html`, `football-team.html`, `confess.html`, `woo.html` — App Store / Google Play'deki uygulamaların sayfaları
-- `kira-takip.html` — Android projesi, `tikir.html` — Tıkır web projesi (çok yakında)
+- `tikir.html` — Tıkır web projesi (çok yakında)
 - `blog.html`, `blog/` — blog yazıları
 - `gizlilik-politikasi.html` — web sitesinin kendi gizlilik politikası
 - `hizmetler.html`, `flutter-mobil-uygulama-gelistirme.html`, `web-sitesi-gelistirme.html`, `about.html`, `contact.html` — hizmet, hakkımda ve iletişim sayfaları

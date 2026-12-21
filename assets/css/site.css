@@ -488,3 +488,16 @@ article.prose{background:var(--surface);border:1px solid var(--line);border-radi
 .hero2 .hero-bg{background:radial-gradient(42% 55% at 76% 50%,color-mix(in srgb,var(--accent,#2563eb) 20%,transparent),transparent 70%),
   radial-gradient(30% 40% at 92% 12%,color-mix(in srgb,#a855f7 14%,transparent),transparent 70%)}
 @media (max-width:640px){.stats{display:grid;grid-template-columns:1fr 1fr;gap:28px 12px}.stats b{font-size:clamp(2rem,9vw,2.6rem)}}
+/* ---------- v5: store screenshot cards ---------- */
+.device.poster{padding:0;background:none;border-radius:calc(var(--w)*.085);overflow:hidden;
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--text) 10%,transparent),0 calc(var(--w)*.2) calc(var(--w)*.34) calc(var(--w)*-.15) rgba(15,23,42,.5),0 calc(var(--w)*.07) calc(var(--w)*.13) calc(var(--w)*-.08) rgba(0,0,0,.4)}
+.device.poster img{border-radius:0;aspect-ratio:var(--ar);object-fit:cover;background:#111}
+.device.poster .island,.device.poster::before{display:none}
+.device.poster::after{inset:0;border-radius:inherit;background:linear-gradient(120deg,rgba(255,255,255,.14) 0%,rgba(255,255,255,0) 30%)}
+.hero-visual .front.poster{--w:clamp(250px,24vw,320px)}
+.hero-visual .back-l.poster,.hero-visual .back-r.poster{--w:clamp(205px,19vw,262px)}
+.t-devices .front.poster{--w:clamp(190px,18vw,230px)}
+.tile.full .t-devices .front.poster{--w:clamp(210px,20vw,260px)}
+.t-devices .poster.back-l,.t-devices .poster.back-r{--w:clamp(170px,16vw,205px)}
+@media (max-width:900px){.hero-visual .front.poster{--w:min(54vw,260px)}.hero-visual .back-l.poster,.hero-visual .back-r.poster{--w:min(43vw,210px)}}
+@media (max-width:900px){.hero2 .hero-visual{margin-top:22px}}
