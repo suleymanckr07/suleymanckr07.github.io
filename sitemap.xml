@@ -157,13 +157,6 @@
     <image:image><image:loc>https://suleymanckr07.github.io/assets/img/apps/kira-takip-512.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://suleymanckr07.github.io/dugun-planlayacim.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://suleymanckr07.github.io/assets/img/apps/dugun-planlayacim-512.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://suleymanckr07.github.io/applications.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -218,15 +211,51 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://suleymanckr07.github.io/dugun-planlayacim-privacy.html</loc>
+    <loc>https://suleymanckr07.github.io/zinzong-privacy.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://suleymanckr07.github.io/zinzong-privacy.html</loc>
+    <loc>https://suleymanckr07.github.io/hizmetler.html</loc>
     <lastmod>2026-12-21</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://suleymanckr07.github.io/assets/img/og/hizmetler.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://suleymanckr07.github.io/flutter-mobil-uygulama-gelistirme.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://suleymanckr07.github.io/assets/img/og/hizmetler.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://suleymanckr07.github.io/web-sitesi-gelistirme.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://suleymanckr07.github.io/assets/img/og/hizmetler.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://suleymanckr07.github.io/tikir.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suleymanckr07.github.io/assets/img/og/tikir.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://suleymanckr07.github.io/about.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://suleymanckr07.github.io/assets/img/og/hizmetler.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://suleymanckr07.github.io/contact.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://suleymanckr07.github.io/assets/img/og/hizmetler.jpg</image:loc></image:image>
   </url>
 </urlset>

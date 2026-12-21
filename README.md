@@ -1,12 +1,13 @@
-# SC Mobile Studio — suleymanckr07.github.io
+# SC Studio — suleymanckr07.github.io
 
-Süleyman Çakır'ın mobil uygulama stüdyosu **SC Mobile Studio**'nun web sitesi. GitHub Pages ile yayınlanır: https://suleymanckr07.github.io
+Süleyman Çakır'ın mobil uygulama ve web stüdyosu **SC Studio**'nun web sitesi (Google Play geliştirici adı: SC Mobile Studio). GitHub Pages ile yayınlanır: https://suleymanckr07.github.io
 
 ## Yapı
 
 - `index.html` — ana sayfa (uygulamalar, hizmetler, hakkımda, iletişim)
 - `daily-information.html`, `watched.html`, `football-team.html`, `confess.html`, `woo.html` — App Store / Google Play'deki uygulamaların sayfaları
-- `kira-takip.html`, `dugun-planlayacim.html` — Android projeleri
+- `kira-takip.html` — Android projesi, `tikir.html` — Tıkır web projesi (çok yakında)
+- `hizmetler.html`, `flutter-mobil-uygulama-gelistirme.html`, `web-sitesi-gelistirme.html`, `about.html`, `contact.html` — hizmet, hakkımda ve iletişim sayfaları
 - `en/` — İngilizce sürüm (ana sayfa ve yayındaki uygulamalar)
 - `*-privacy.html`, `privacy-policy.html`, `terms-of-service.html`, `child-safety.html` — mağaza sayfalarının bağlantı verdiği politika sayfaları (adresleri değiştirmeyin)
 - `assets/css/site.css`, `assets/js/site.js` — tüm sayfaların ortak stili ve küçük betikleri (framework yok)
